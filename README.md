@@ -1,22 +1,17 @@
-# Hi, I'm Larissa Ionafa 👋
+## About me <img width="45" alt="about" src="https://64.media.tumblr.com/32a125c889dce532-ae/s500x750/46cc98ea725d7d4e38d49a18f716feb502becdff.gifv">
 
-<table>
-  <tr>
-    <td width="62%" valign="top">
-      <pre><code>object **y0naha** {
+<img align="right" width="300" src="https://giffiles.alphacoders.com/187/187960.gif" />
+
+```kotlin
+object **y0naha** {
  val name = "Larissa Ionafa"
  val acknowledgements = "Software Engineer @Porto"
  
  val primarySkillset = "wip"
  val languages = listOf("Java","Python", "JavaScript","Angular", "HTML", "CSS") 
 
-}</code></pre>
-    </td>
-    <td width="38%" valign="top" align="center">
-      <img width="100%" alt="Animated illustration" src="https://giffiles.alphacoders.com/187/187960.gif">
-    </td>
-  </tr>
-</table>
+}
+```
 
 Software Engineer at Porto, focused on **Cloud Infrastructure, DevOps, and Performance Engineering**. I build resilient systems, automated load-testing pipelines, and infrastructure-as-code solutions.
 
