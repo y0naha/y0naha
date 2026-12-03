@@ -1,4 +1,4 @@
-## About me <img width="45" alt="about" src="https://64.media.tumblr.com/32a125c889dce532-ae/s500x750/46cc98ea725d7d4e38d49a18f716feb502becdff.gifv">
+## About me 🦆
 
 <img align="right" width="300" src="https://giffiles.alphacoders.com/187/187960.gif" />
 
@@ -38,16 +38,6 @@ Software Engineer at Porto, focused on **Cloud Infrastructure, DevOps, and Perfo
 - **Backend & Scripting:** Node.js · TypeScript · Bash · PowerShell
 - **Performance & Observability:** Grafana k6 · Load and stress testing
 - **Certification:** AWS Certified Cloud Practitioner
-
----
-
-### 🚀 Featured Projects
-
-| Project | Focus | Stack | Status |
-| :--- | :--- | :--- | :--- |
-| **Cloud Load-Tested API** | Auto-scaling REST API with automated k6 stress suites and bottleneck reports | AWS · Terraform · Node.js · k6 | 🚧 Building |
-| **Retro Collection Manager** | CLI and static catalog generator for handheld game libraries and save backups | Node.js · TypeScript · GitHub Actions | 📋 Planned |
-| **DevOps Sandbox Templates** | Reusable Terraform modules and CI/CD workflows for fast prototyping | Terraform · GitHub Actions · Docker | 📋 Planned |
 
 ---
 
