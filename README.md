@@ -1,48 +1,32 @@
+# Larissa Ionafa
 
-## About me <img width="45" alt="about" src="https://64.media.tumblr.com/32a125c8894dafc2ac89105babbbe054/753d267fdce0c532-ae/s500x750/46cc98ea725d7d4e38d49a18f716feb502becdff.gifv"> 
+Software Engineer at Porto.
 
-<img align="right" width="300" src="https://giffiles.alphacoders.com/187/187960.gif" />
+I work with Java, Python, JavaScript, Angular, HTML, and CSS.
 
-```kotlin
-object **y0naha** {
- val name = "Larissa Ionafa"
- val acknowledgements = "Software Engineer @Porto"
- 
- val primarySkillset = "wip"
- val languages = listOf("Java","Python", "JavaScript","Angular", "HTML", "CSS") 
+## Technologies
 
-}
-```
+<p>
+  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=222222">
+  <img alt="Angular" src="https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white">
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white">
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white">
+</p>
 
-## **Programming languages and tools:**  
+## GitHub
 
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/java/java.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/angular/angular.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png"></code>
+<p>
+  <img alt="GitHub statistics for y0naha" src="https://github-readme-stats.vercel.app/api?username=y0naha&show_icons=true&hide_border=true&theme=transparent">
+  <img alt="Most used languages for y0naha" src="https://github-readme-stats.vercel.app/api/top-langs/?username=y0naha&layout=compact&hide_border=true&theme=transparent">
+</p>
 
-## **GitHub Statistics**
+## Connect
 
-<a href="https://github.com/Gurupreet">
- <img align="center" src="https://github-readme-stats.vercel.app/api?username=y0naha&show_icons=true&theme=dracula&line_height=27" alt="**y0naha** github stats"/>
-</a>
-<a href="https://github.com/Gurupreet">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=y0naha&theme=dracula&hide_langs_below=1" />
-</a>
-
-
-#### More about me:
-
-<div> 
-  <a href="https://www.instagram.com/larissaionafa/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
- <a href="https://discord.gg/h9UBdVYFJG" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a> 
-  <a href = "mailto:lionafa@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/larissa-ionafa/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
- 
-  ![Snake animation](https://github.com/rafaballerini/rafaballerini/blob/output/github-contribution-grid-snake.svg)
- 
-</div>
-
+<p>
+  <a href="https://www.linkedin.com/in/larissa-ionafa/">LinkedIn</a> ·
+  <a href="https://www.instagram.com/larissaionafa/">Instagram</a> ·
+  <a href="https://discord.gg/h9UBdVYFJG">Discord</a> ·
+  <a href="mailto:lionafa@gmail.com">Email</a>
+</p>
